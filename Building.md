@@ -39,4 +39,4 @@ The following steps should help you (re)build _La Gonette_ from the command line
 
 Code contributions should be sent via github as pull requests, from feature branches [as explained here](https://help.github.com/articles/using-pull-requests).
 
-You also should read our [contributing guide](https://github.com/La-Gonette/lagonette-android/wiki/Contributing)
+You also should read our [contributing guide](https://github.com/La-Gonette/lagonette-android/wiki/Contributing).

@@ -1,11 +1,9 @@
-# Building _La Gonette_
-
-## Basics
+# Basics
 
 _La Gonette_ uses [Gradle](http://gradle.org) to build the project and to maintain
 dependencies.
 
-## Building _La Gonette_
+# Building _La Gonette_
 
 The following steps should help you (re)build _La Gonette_ from the command line.
 
@@ -24,8 +22,7 @@ The following steps should help you (re)build _La Gonette_ from the command line
 
         ./gradlew assembleDebug
 
-Setting up a development environment
-------------------------------------
+# Setting up a development environment
 
 [Android Studio](https://developer.android.com/sdk/installing/studio.html) is the recommended development environment.
 
@@ -38,8 +35,7 @@ Setting up a development environment
 7. Default config options should be good enough.
 8. Project initialisation and build should proceed.
 
-Contributing code
------------------
+# Contributing code
 
 Code contributions should be sent via github as pull requests, from feature branches [as explained here](https://help.github.com/articles/using-pull-requests).
 
